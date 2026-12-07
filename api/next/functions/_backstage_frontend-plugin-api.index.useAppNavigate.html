@@ -15,7 +15,7 @@
 <section class="tsd-panel">
 <ul class="tsd-signatures">
 <li class="">
-<div class="tsd-signature tsd-anchor-link" id="useappnavigate"><span class="tsd-kind-call-signature">useAppNavigate</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span><br/>    <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">path</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/_backstage_frontend-plugin-api.index.AppNavigateOptions.html" class="tsd-signature-type tsd-kind-interface">AppNavigateOptions</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">;</span><br/>    <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">delta</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">;</span><br/><span class="tsd-signature-symbol">}</span><a href="#useappnavigate" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-signature tsd-anchor-link" id="useappnavigate"><span class="tsd-kind-call-signature">useAppNavigate</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/_backstage_frontend-plugin-api.index.AppNavigate.html" class="tsd-signature-type tsd-kind-interface">AppNavigate</a><a href="#useappnavigate" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <div class="tsd-comment tsd-typography"><p>Navigate using the app history when registered, otherwise React Router's
 <code>useNavigate</code>.</p>
@@ -29,46 +29,9 @@ entries. External URLs are supported when app history is registered; the old
 frontend system retains React Router navigation semantics.</p>
 <p>The react-aria-style counterpart to this hook is <a href="_backstage_frontend-plugin-api.index.useAppHref.html" class="tsd-kind-function">useAppHref</a>.</p>
 </div>
-<h4 class="tsd-returns-title">Returns <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">path</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/_backstage_frontend-plugin-api.index.AppNavigateOptions.html" class="tsd-signature-type tsd-kind-interface">AppNavigateOptions</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">;</span> <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">delta</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span> <span class="tsd-signature-symbol">}</span></h4>
-<ul class="tsd-parameters">
-<li class="tsd-parameter-signature">
-<ul class="tsd-signatures">
-<li class="tsd-signature"><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">path</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/_backstage_frontend-plugin-api.index.AppNavigateOptions.html" class="tsd-signature-type tsd-kind-interface">AppNavigateOptions</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span></li>
-<li class="tsd-description">
-<div class="tsd-comment tsd-typography"><p>Navigate to an app-absolute path or an external URL.</p>
-<p>Path targets must start with <code>/</code> and exclude the deployment basename.
-Empty, query-only, and hash-only targets use the current pathname.
-An empty target clears query and hash. Path-relative
-targets, including <code>.</code> and <code>..</code>, are rejected; use a page routing adapter
-for library-relative navigation.</p>
-<p>Absolute URLs (including same-origin URLs), protocol-relative URLs, and
-schemes such as <code>mailto:</code> are handled by the browser. The <code>replace</code>
-option replaces the browser history entry; <code>state</code> is only used for
-app-absolute path navigation. Executable URL schemes are replaced with
-<code>about:blank</code> and a warning.</p>
-<p>Successful app-absolute pushes and replacements update getSnapshot()
-and notify subscribers synchronously before returning.
-Numeric history traversal may complete asynchronously and is observed
-through <code>subscribe</code>. External navigation does not synchronously update
-the app location.</p>
-</div>
-<div class="tsd-parameters">
-<h4 class="tsd-parameters-title">Parameters</h4>
-<ul class="tsd-parameter-list">
-<li><span><span class="tsd-kind-parameter">path</span>: <span class="tsd-signature-type">string</span></span></li>
-<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/_backstage_frontend-plugin-api.index.AppNavigateOptions.html" class="tsd-signature-type tsd-kind-interface">AppNavigateOptions</a></span></li></ul></div>
-<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4></li>
-<li class="tsd-signature"><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">delta</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span></li>
-<li class="tsd-description">
-<div class="tsd-comment tsd-typography"><p>Traverse a relative number of history entries.</p>
-</div>
-<div class="tsd-parameters">
-<h4 class="tsd-parameters-title">Parameters</h4>
-<ul class="tsd-parameter-list">
-<li><span><span class="tsd-kind-parameter">delta</span>: <span class="tsd-signature-type">number</span></span></li></ul></div>
-<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4></li></ul></li></ul><aside class="tsd-sources">
+<h4 class="tsd-returns-title">Returns <a href="../interfaces/_backstage_frontend-plugin-api.index.AppNavigate.html" class="tsd-signature-type tsd-kind-interface">AppNavigate</a></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/backstage/backstage/blob/33ee6b59f2bc9abbc264c4d4d43a152ab26dd250/packages/frontend-plugin-api/src/routing/useAppNavigate.ts#L112">packages/frontend-plugin-api/src/routing/useAppNavigate.ts:112</a></li></ul></aside></div></li></ul></section></div>
+<li>Defined in <a href="https://github.com/abdul-karim-mia/backstage/blob/2692e801b921c7a3ba823cd31034ce5b27cb6d4b/packages/frontend-plugin-api/src/routing/useAppNavigate.ts#L127">packages/frontend-plugin-api/src/routing/useAppNavigate.ts:127</a></li></ul></aside></div></li></ul></section></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">
